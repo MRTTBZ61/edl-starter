@@ -30,7 +30,7 @@ def test_root_endpoint(client):
 
     # ASSERT : Vérifier la réponse
     assert response.status_code == 200
-    assert "Welcome to TaskFlow API" in response.json()["message"]
+    assert response.json()["message"] == "Welcome to TaskFlow API - déployé automatiquement !"
 
 
 def test_health_check(client):
